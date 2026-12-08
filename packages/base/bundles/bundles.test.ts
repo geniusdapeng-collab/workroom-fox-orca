@@ -91,8 +91,9 @@ describe.runIf(RUN_DB)("行业装配 PG 集成（F2.10 铁律）", async () => {
     expect(p.filledCount).toBe(6);
     expect(p.checks.map((c) => c.ok)).toEqual([true, true, true, true, true, true]);
     expect(p.canActivate).toBe(true);
-    // 班组卡：7 preset 全注册且围栏绑定合法（P7E2）
-    expect(p.agents.filter((agent) => agent.presetKey === "company-ceo")).toHaveLength(1);
+    // 狐狸先生实验保存自己的 11 个酒店岗位定义。
+    expect(p.agents).toHaveLength(11);
+    expect(p.agents.filter((agent) => agent.presetKey === "pricing-agent")).toHaveLength(1);
     expect(p.agents.every((a) => a.fenceOk)).toBe(true);
     expect(p.slots[0]!.summary).toContain("组字段");
     expect(p.slots[5]).toMatchObject({ id: "ui", filled: true, failed: false });
