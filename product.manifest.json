@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "workloom.product/v1",
+  "productId": "workroom-fox-orca",
+  "role": "experiment",
+  "displayName": "狐狸先生 ORCA",
+  "packageName": "workroom-fox-orca",
+  "repository": "geniusdapeng-collab/workroom-fox-orca",
+  "defaultBundle": "hotel",
+  "demoWorkspaceSlug": "yunqi-hotel",
+  "demoMemberNo": "MEM-001",
+  "release": {
+    "appId": "com.geniusdapeng.workroomfox.orca",
+    "channel": "stable",
+    "artifactPrefix": "Workroom.Fox.ORCA",
+    "workflow": ".github/workflows/build-desktop.yml",
+    "website": "apps/site"
+  },
+  "desktop": {
+    "portOffset": 540
+  },
+  "clients": {
+    "bPc": {
+      "enabled": true,
+      "entry": "apps/web"
+    },
+    "bMobile": {
+      "enabled": true,
+      "entry": "apps/webb"
+    },
+    "cMobile": {
+      "enabled": true,
+      "entry": "apps/webc"
+    }
+  }
+}

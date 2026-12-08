@@ -1,0 +1,9 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+overrides:
+  "@workloom/ui@0.1.17": "https://github.com/geniusdapeng-collab/workloom-im/releases/download/ui-v0.1.17/workloom-ui-0.1.17.tgz"
+onlyBuiltDependencies:
+  - electron-winstaller
+  - esbuild
+  - node-pty
